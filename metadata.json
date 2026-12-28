@@ -1,0 +1,6 @@
+{
+  "name": "Hirely — WORK Safe Job Portal",
+  "description": "Verified jobs, zero fake listings. Join the beta waitlist for Hirely with GSTIN verification, moderated roles, safe chat, and Nimo AI text-based career guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
